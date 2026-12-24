@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Nummus">
+  <rect width="512" height="512" rx="112" fill="#000091" />
+  <!-- Anneau extérieur évoquant une pièce de monnaie -->
+  <circle cx="256" cy="256" r="174" fill="#FFFFFF" />
+  <circle cx="256" cy="256" r="150" fill="none" stroke="#000091" stroke-width="12" stroke-dasharray="18 10" />
+  <!-- Liseré tricolore discret -->
+  <rect x="176" y="346" width="53" height="10" rx="5" fill="#000091" />
+  <rect x="229" y="346" width="54" height="10" rx="5" fill="#E5E5E5" />
+  <rect x="283" y="346" width="53" height="10" rx="5" fill="#E1000F" />
+  <!-- Monogramme N -->
+  <path
+    d="M196 318V194h34l68 82v-82h34v124h-34l-68-82v82h-34z"
+    fill="#000091"
+  />
+</svg>

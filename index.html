@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+
+    <!-- Métadonnées PWA et thème clair/sombre automatique -->
+    <title>Nummus — Ma collection Numista</title>
+    <meta
+      name="description"
+      content="Application PWA hors-ligne et en ligne pour vérifier votre collection de pièces, billets et exonumia Numista."
+    />
+    <meta
+      name="theme-color"
+      content="#FFFFFF"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#161616"
+      media="(prefers-color-scheme: dark)"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Nummus" />
+
+    <!-- Icônes -->
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  </head>
+  <body
+    class="bg-fond-principal text-texte-principal antialiased selection:bg-bleu-france/15 dark:bg-fond-sombre dark:text-texte-sombre dark:selection:bg-bleu-france-clair/25"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

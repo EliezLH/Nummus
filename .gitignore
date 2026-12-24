@@ -1,0 +1,21 @@
+# Dépendances
+node_modules/
+
+# Build Vite & PWA
+dist/
+dev-dist/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Environnement local (ne jamais commiter de clé API)
+.env
+.env.local
+.env.*.local
