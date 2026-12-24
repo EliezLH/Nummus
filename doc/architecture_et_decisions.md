@@ -1,9 +1,5 @@
 # Architecture & Décisions de conception — Nummus
 
-> Document de référence technique retraçant les choix d'architecture et les évolutions apportées tout au long du projet (Étapes 1 à 5) par rapport au [cahier des charges](../cahier_des_charges.md).
-
----
-
 ## 1. Vue d'ensemble de l'architecture
 
 ### 1.1. Arborescence modulaire (`src/` et `public/`)

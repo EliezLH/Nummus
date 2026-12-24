@@ -60,7 +60,6 @@ projet-nummus/
 │   ├── services/                # Client Numista API v3 (numistaApi.js)
 │   └── utils/                   # Parseur CSV, filtres collection, stockage local
 ├── doc/                         # Documentation API Numista & décisions d'architecture
-├── cahier_des_charges.md        # Spécification initiale du projet
 ├── swagger.yaml                 # Spécification OpenAPI Numista v3.36.4
 └── vite.config.js               # Configuration Vite + Manifeste PWA + Workbox
 ```
